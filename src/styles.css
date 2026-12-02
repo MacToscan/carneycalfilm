@@ -1586,3 +1586,21 @@ input:focus-visible {
     margin-block: auto;
   }
 }
+
+/* Identidad de la productora: símbolo en cabecera y letras en el pie. */
+.producer-brand {
+  width: 58px;
+  height: 55px;
+}
+.footer-producer-logo {
+  display: block;
+  width: 190px;
+  height: auto;
+  margin-top: 8px;
+}
+@media (max-width: 700px) {
+  .producer-brand {
+    width: 44px;
+    height: 44px;
+  }
+}
