@@ -1647,3 +1647,23 @@ input:focus-visible {
     width: 160px;
   }
 }
+
+/* Cabecera móvil: nombre de la productora y menú en el extremo derecho. */
+@media (max-width: 1000px) {
+  header .producer-brand {
+    width: 190px;
+    gap: 0;
+  }
+  header .producer-brand .producer-symbol,
+  header .menu-label,
+  header .header-instagram {
+    display: none;
+  }
+  header .producer-brand .producer-wordmark {
+    width: 100%;
+  }
+  header .menu-toggle {
+    margin-left: auto;
+    justify-content: center;
+  }
+}
