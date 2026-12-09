@@ -20,7 +20,7 @@ export function movieSchema(origin) {
     image: new URL('/images/belmez-poster.jpg', origin).href,
     genre: 'Terror',
     inLanguage: 'es',
-    director: { '@type': 'Person', name: film.director },
+    director: film.directors.map((name) => ({ '@type': 'Person', name })),
     actor: [
       ...film.cast.map(({ name }) => ({ '@type': 'Person', name })),
       ...film.additionalCast.map(([name]) => ({ '@type': 'Person', name })),

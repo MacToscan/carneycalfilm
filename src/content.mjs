@@ -4,7 +4,8 @@ import { stills } from './stills.mjs';
 export const film = {
   title: 'Bélmez',
   subtitle: 'La historia de Carne y cal',
-  director: 'Eduardo Álvarez',
+  director: 'Eduardo Álvarez e Ignacio Malagón',
+  directors: ['Eduardo Álvarez', 'Ignacio Malagón'],
   writers: 'Ignacio Malagón y Máximo Bonatti',
   author: 'Dídac Toscano Martín',
   producer: 'Maravilla Films',
@@ -51,6 +52,13 @@ export const film = {
     stills,
     makingOf: [],
     press: [
+      {
+        outlet: 'laCritica.es',
+        title:
+          '«Bélmez, la historia de carne y cal», la película que lleva al cine el misterio de las caras de Jaén con Karra Elejalde',
+        date: '2026-11-25',
+        url: 'https://lacritica.es/belmez-historia-carne-cal-rodaje/',
+      },
       {
         outlet: 'MónTerrassa',
         title: 'Terrassa acull el rodatge d’un film de terror sobre les cares de Bélmez',

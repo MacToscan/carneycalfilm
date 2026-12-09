@@ -51,7 +51,7 @@ assert len(home.json_ld) == 1
 movie = home.json_ld[0]
 assert movie['@type'] == 'Movie' and movie['@context'] == 'https://schema.org'
 assert movie['url'] == origin and len(movie['actor']) == 12
-assert movie['director']['name'] == 'Eduardo Álvarez'
+assert [person['name'] for person in movie['director']] == ['Eduardo Álvarez', 'Ignacio Malagón']
 assert movie['productionCompany']['name'] == 'Maravilla Films'
 assert 'datePublished' not in movie and 'aggregateRating' not in movie
 locations = [e.text for e in ET.parse(dist / 'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]

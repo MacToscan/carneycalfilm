@@ -1,6 +1,6 @@
 ---
 import InstagramLink from './InstagramLink.astro';
-import { editorial } from '../content.mjs';
+import { editorial, film } from '../content.mjs';
 ---
 
 <section
@@ -9,7 +9,7 @@ import { editorial } from '../content.mjs';
 >
   <div class="hero-copy">
     <p class="eyebrow hero-director">
-      Una película de terror de <span class="director-name">Eduardo Álvarez</span>
+      Una película de terror de <span class="director-name">{film.director}</span>
     </p>
 
     <h1
