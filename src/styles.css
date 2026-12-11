@@ -454,7 +454,7 @@ footer .text-link {
   .hero {
     min-height: calc(100svh - 68px);
     padding: 14px var(--gutter) 48px;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
     align-content: center;
   }
@@ -584,7 +584,8 @@ header nav {
 .hero-director {
   font-size: clamp(9px, 0.8vw, 11px);
   letter-spacing: 0.12em;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .hero-director::before {
   display: none;
