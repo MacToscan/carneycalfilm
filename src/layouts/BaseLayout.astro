@@ -202,10 +202,9 @@ const verification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
     </main>
 
     <!-- Pie de página -->
-    <footer>
-      <p>
-        Una producción de
-        <br />
+    <footer class="film-footer">
+      <div class="footer-production">
+        <p>Una producción de</p>
         <img
           class="footer-producer-logo"
           src="/images/maravilla-films-wordmark.webp"
@@ -213,9 +212,30 @@ const verification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
           width="760"
           height="80"
         />
-      </p>
+      </div>
+      <div
+        class="footer-distribution"
+        aria-label="Distribución de la película"
+      >
+        <img
+          src="/images/abismo-caracol-white.webp"
+          alt="Abismo Caracol"
+          width="600"
+          height="330"
+          loading="lazy"
+        />
+        <div class="footer-distribution-details">
+          <p>National &amp; International Film Distribution</p>
+          <address>
+            <a href="mailto:abismocaracoldistribucion@gmail.com">
+              abismocaracoldistribucion@gmail.com
+            </a>
+            <a href="tel:+34622193119">+34 622 193 119</a>
+          </address>
+        </div>
+      </div>
       <a
-        class="text-link"
+        class="text-link footer-top"
         href="#inicio"
       >
         Volver al inicio ↑
